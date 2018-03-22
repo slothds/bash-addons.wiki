@@ -1,8 +1,8 @@
 # Bash Prompt Generator
 -----------------------
-bash_prompt default string
-![bash_prompt default string](/uploads/05f19a1451ac03cc3198102c07a4656a/bash_prompt.png)
-
+bash_prompt default string  
+![bash_prompt default string](https://raw.githubusercontent.com/slothds/bash-addons/master/bash-prompt/examples/default.png)
+  
 [Examples](examples) for more details.
 
 ## Installation
