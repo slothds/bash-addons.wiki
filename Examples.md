@@ -51,7 +51,7 @@ fi
 
 [[ -w ${PWD} ]] && color_path='3;32' || color_path='3;31'
 
-string_shell='(${SHELL/\/*bin\//}/\l)'
+string_shell='(${SHELL/#\/*bin\//}/\l)'
 color_shell='1;36'
 
 prompt='${string_user}${string_shell}${string_cmd} ${string_path}${string_git} ${string_char}'
