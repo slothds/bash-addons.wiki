@@ -8,7 +8,8 @@ bash_prompt default string
 ## Installation
 * ``` sudo cp bash_prompt.sh /etc/profile.d/ ```
 * for git support:
-  * ``` curl -sSL \
+  * ```
+    curl -sSL \
     https://raw.githubusercontent.com/git/git/master/contrib/completion/git-prompt.sh \
     -o /etc/profile.d/git-prompt.sh
     ```
