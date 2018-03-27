@@ -4,7 +4,7 @@ bash_prompt default string
 ![bash_prompt default string](https://raw.githubusercontent.com/slothds/bash-addons/master/bash-prompt/examples/default_2.1.png)
 
 ## Installation
-* ``` sudo cp bash_prompt.sh /etc/profile.d/ ```
+* ``` sudo cp bash${BASH_VERSINFO[0]}${BASH_VERSINFO[1]}_prompt.sh /etc/profile.d/ ```
 * for git support:
   * ```
     curl -sSL \
