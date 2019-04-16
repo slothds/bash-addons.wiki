@@ -37,7 +37,6 @@ string_char='\$'
 export PROMPT_DIRTRIM=2
 
 git_enable='yes'
-time_enable='yes'
 string_git=' (%s)'
 color_git='1;34'
 
